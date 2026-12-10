@@ -203,4 +203,4 @@ Each member checks the items below, at least those in their area, then records a
 | Lasal | | | |
 | Yasith | | | |
 | Hesara | | | |
-| Pasindu | | | |
+| Pasindu | |approve| |
